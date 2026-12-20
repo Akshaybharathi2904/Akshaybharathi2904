@@ -147,94 +147,172 @@ Currently, I'm strengthening my **DSA** skills, exploring **Agentic AI**, and wo
 <!-- 7. FEATURED PROJECTS -->
 ## `04` // Featured Projects
 
-### ◆ Flagship Project — ISRO Multimodal Earth Observation AI
-
-> An AI-powered satellite imagery analysis platform designed for Earth observation, environmental monitoring, and disaster detection.
-
-- **Capabilities:** Satellite image classification, ResNet50-based land classification, Siamese CNN-based change detection, disaster detection, interactive geographical visualization, and Earth observation data integration.
-- **Stack:** `Python` · `FastAPI` · `PyTorch` · `ResNet50` · `Siamese CNN` · `React` · `Leaflet` · `ChromaDB`
-- **Repository:** [AI-Powered-Multimodal-Earth-Observation-Analysis-Platform](https://github.com/Akshaybharathi2904/AI-Powered-Multimodal-Earth-Observation-Analysis-Platform)
-
-<p>
-  <img src="https://img.shields.io/badge/Python-0b0f1a?style=flat-square&logo=python&logoColor=22d3ee" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-0b0f1a?style=flat-square&logo=fastapi&logoColor=22d3ee" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PyTorch-0b0f1a?style=flat-square&logo=pytorch&logoColor=f43f5e" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/ResNet50-0b0f1a?style=flat-square" alt="ResNet50" />
-  <img src="https://img.shields.io/badge/Siamese_CNN-0b0f1a?style=flat-square" alt="Siamese CNN" />
-  <img src="https://img.shields.io/badge/React-0b0f1a?style=flat-square&logo=react&logoColor=22d3ee" alt="React" />
-  <img src="https://img.shields.io/badge/Leaflet-0b0f1a?style=flat-square&logo=leaflet&logoColor=22d3ee" alt="Leaflet" />
-  <img src="https://img.shields.io/badge/ChromaDB-0b0f1a?style=flat-square" alt="ChromaDB" />
-</p>
+<table>
+  <tr>
+    <td colspan="2" align="center">
+      <br />
+      <img src="https://img.shields.io/badge/★_FLAGSHIP_PROJECT-EARTH_OBSERVATION_AI-0b0f1a?style=for-the-badge&color=f43f5e&labelColor=111827" alt="Flagship Project" />
+      <h3>🛰️ ISRO Multimodal Earth Observation AI</h3>
+      <p>
+        <a href="https://github.com/Akshaybharathi2904/AI-Powered-Multimodal-Earth-Observation-Analysis-Platform">
+          <img width="94%" src="assets/projects/isro-earth-obs.svg" alt="ISRO Multimodal Earth Observation AI" />
+        </a>
+      </p>
+      <p><em>An AI-powered satellite imagery analysis platform designed for Earth observation, environmental monitoring, and disaster detection.</em></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Key Capabilities</strong>
+      <ul>
+        <li>🛰️ <strong>Satellite Classification</strong> — ResNet50-based land-use &amp; land-cover classification</li>
+        <li>🔍 <strong>Change Detection</strong> — Siamese CNN-based temporal imagery comparison</li>
+        <li>🚨 <strong>Disaster Detection</strong> — Automated environmental &amp; hazard monitoring</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Architecture &amp; Geo-Intelligence</strong>
+      <ul>
+        <li>🗺️ <strong>Interactive Mapping</strong> — Geographical visualization powered by Leaflet</li>
+        <li>🌍 <strong>Earth Observation Data</strong> — Multimodal satellite data integration</li>
+        <li>⚡ <strong>FastAPI + Vector Retrieval</strong> — High-speed inference &amp; ChromaDB indexing</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <p>
+        <img src="https://img.shields.io/badge/Python-0b0f1a?style=flat-square&logo=python&logoColor=22d3ee" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-0b0f1a?style=flat-square&logo=fastapi&logoColor=22d3ee" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/PyTorch-0b0f1a?style=flat-square&logo=pytorch&logoColor=f43f5e" alt="PyTorch" />
+        <img src="https://img.shields.io/badge/ResNet50-0b0f1a?style=flat-square&logoColor=22d3ee" alt="ResNet50" />
+        <img src="https://img.shields.io/badge/Siamese_CNN-0b0f1a?style=flat-square&logoColor=f43f5e" alt="Siamese CNN" />
+        <img src="https://img.shields.io/badge/React-0b0f1a?style=flat-square&logo=react&logoColor=22d3ee" alt="React" />
+        <img src="https://img.shields.io/badge/Leaflet-0b0f1a?style=flat-square&logo=leaflet&logoColor=22d3ee" alt="Leaflet" />
+        <img src="https://img.shields.io/badge/ChromaDB-0b0f1a?style=flat-square&logoColor=f43f5e" alt="ChromaDB" />
+      </p>
+      <p>
+        <a href="https://github.com/Akshaybharathi2904/AI-Powered-Multimodal-Earth-Observation-Analysis-Platform">
+          <img src="https://img.shields.io/badge/View_Repository-GitHub-0b0f1a?style=for-the-badge&logo=github&logoColor=22d3ee&labelColor=111827" alt="View ISRO Multimodal Earth Observation AI Repository" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br />
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>02 · MedStock</h3>
-      <p>A MERN-stack medical inventory management platform.</p>
+      <div align="center">
+        <h3>💊 MedStock</h3>
+        <a href="https://github.com/Akshaybharathi2904/Medstock-">
+          <img width="100%" src="assets/projects/medstock.svg" alt="MedStock Illustration" />
+        </a>
+        <p><em>A MERN-stack medical inventory management and billing platform.</em></p>
+      </div>
       <ul>
-        <li>JWT authentication &amp; medicine management</li>
-        <li>Sales, billing, purchase &amp; restocking</li>
-        <li>Low-stock alerts &amp; expiry alerts</li>
-        <li>Dashboard analytics &amp; PDF billing receipts</li>
+        <li>🔐 JWT authentication &amp; medicine management</li>
+        <li>🧾 Sales, billing, purchase &amp; restocking</li>
+        <li>⚠️ Low-stock alerts &amp; expiry alerts</li>
+        <li>📊 Dashboard analytics &amp; PDF billing receipts</li>
       </ul>
-      <p>
-        <img src="https://img.shields.io/badge/MongoDB-0b0f1a?style=flat-square&logo=mongodb&logoColor=22d3ee" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/Express.js-0b0f1a?style=flat-square&logo=express&logoColor=f43f5e" alt="Express.js" />
-        <img src="https://img.shields.io/badge/React.js-0b0f1a?style=flat-square&logo=react&logoColor=22d3ee" alt="React.js" />
-        <img src="https://img.shields.io/badge/Node.js-0b0f1a?style=flat-square&logo=nodedotjs&logoColor=f43f5e" alt="Node.js" />
-      </p>
-      <p><a href="https://github.com/Akshaybharathi2904/Medstock-">View Repository &rarr;</a></p>
+      <div align="center">
+        <p>
+          <img src="https://img.shields.io/badge/MongoDB-0b0f1a?style=flat-square&logo=mongodb&logoColor=22d3ee" alt="MongoDB" />
+          <img src="https://img.shields.io/badge/Express.js-0b0f1a?style=flat-square&logo=express&logoColor=f43f5e" alt="Express.js" />
+          <img src="https://img.shields.io/badge/React.js-0b0f1a?style=flat-square&logo=react&logoColor=22d3ee" alt="React.js" />
+          <img src="https://img.shields.io/badge/Node.js-0b0f1a?style=flat-square&logo=nodedotjs&logoColor=f43f5e" alt="Node.js" />
+        </p>
+        <p>
+          <a href="https://github.com/Akshaybharathi2904/Medstock-">
+            <img src="https://img.shields.io/badge/View_Repository-MedStock-0b0f1a?style=for-the-badge&logo=github&logoColor=22d3ee&labelColor=111827" alt="View MedStock Repository" />
+          </a>
+        </p>
+      </div>
     </td>
     <td width="50%" valign="top">
-      <h3>03 · CivicSwarm</h3>
-      <p>An AI-powered civic issue resolution platform.</p>
+      <div align="center">
+        <h3>🏙️ CivicSwarm</h3>
+        <a href="https://github.com/Akshaybharathi2904/Civic">
+          <img width="100%" src="assets/projects/civicswarm.svg" alt="CivicSwarm Illustration" />
+        </a>
+        <p><em>An AI-powered civic issue resolution platform.</em></p>
+      </div>
       <ul>
-        <li>Complaint understanding</li>
-        <li>Image-based issue analysis</li>
-        <li>Location intelligence</li>
-        <li>Duplicate complaint detection &amp; department routing</li>
+        <li>🧠 AI-driven complaint understanding</li>
+        <li>📷 Image-based issue analysis</li>
+        <li>📍 Location intelligence</li>
+        <li>🔀 Duplicate detection &amp; department routing</li>
       </ul>
-      <p>
-        <img src="https://img.shields.io/badge/React-0b0f1a?style=flat-square&logo=react&logoColor=22d3ee" alt="React" />
-        <img src="https://img.shields.io/badge/Node.js-0b0f1a?style=flat-square&logo=nodedotjs&logoColor=f43f5e" alt="Node.js" />
-        <img src="https://img.shields.io/badge/AI_Integration-0b0f1a?style=flat-square" alt="AI Integration" />
-      </p>
-      <p><a href="https://github.com/Akshaybharathi2904/Civic">View Repository &rarr;</a></p>
+      <div align="center">
+        <p>
+          <img src="https://img.shields.io/badge/React-0b0f1a?style=flat-square&logo=react&logoColor=22d3ee" alt="React" />
+          <img src="https://img.shields.io/badge/Node.js-0b0f1a?style=flat-square&logo=nodedotjs&logoColor=f43f5e" alt="Node.js" />
+          <img src="https://img.shields.io/badge/AI_Integration-0b0f1a?style=flat-square" alt="AI Integration" />
+        </p>
+        <p>
+          <a href="https://github.com/Akshaybharathi2904/Civic">
+            <img src="https://img.shields.io/badge/View_Repository-CivicSwarm-0b0f1a?style=for-the-badge&logo=github&logoColor=f43f5e&labelColor=111827" alt="View CivicSwarm Repository" />
+          </a>
+        </p>
+      </div>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>04 · TravelMate AI</h3>
-      <p>An AI-powered travel recommendation system focused on India.</p>
+      <div align="center">
+        <h3>✈️ TravelMate AI</h3>
+        <a href="https://github.com/Akshaybharathi2904/Travel-Destination-Recommendation-System">
+          <img width="100%" src="assets/projects/travelmate.svg" alt="TravelMate AI Illustration" />
+        </a>
+        <p><em>An AI-powered travel recommendation system focused on India.</em></p>
+      </div>
       <ul>
-        <li>Destination discovery &amp; weather integration</li>
-        <li>Travel recommendations &amp; route optimization</li>
-        <li>Travel-time estimation</li>
-        <li>Day-wise itinerary generation</li>
+        <li>🗺️ Destination discovery &amp; weather integration</li>
+        <li>🧭 Travel recommendations &amp; route optimization</li>
+        <li>⏱️ Travel-time estimation</li>
+        <li>📅 Day-wise itinerary generation</li>
       </ul>
-      <p>
-        <img src="https://img.shields.io/badge/React-0b0f1a?style=flat-square&logo=react&logoColor=22d3ee" alt="React" />
-        <img src="https://img.shields.io/badge/AI_Integration-0b0f1a?style=flat-square" alt="AI Integration" />
-      </p>
-      <p><a href="https://github.com/Akshaybharathi2904/Travel-Destination-Recommendation-System">View Repository &rarr;</a></p>
+      <div align="center">
+        <p>
+          <img src="https://img.shields.io/badge/React-0b0f1a?style=flat-square&logo=react&logoColor=22d3ee" alt="React" />
+          <img src="https://img.shields.io/badge/AI_Integration-0b0f1a?style=flat-square" alt="AI Integration" />
+        </p>
+        <p>
+          <a href="https://github.com/Akshaybharathi2904/Travel-Destination-Recommendation-System">
+            <img src="https://img.shields.io/badge/View_Repository-TravelMate_AI-0b0f1a?style=for-the-badge&logo=github&logoColor=22d3ee&labelColor=111827" alt="View TravelMate AI Repository" />
+          </a>
+        </p>
+      </div>
     </td>
     <td width="50%" valign="top">
-      <h3>05 · Digital Compliance Platform for MSMEs</h3>
-      <p>An AI-powered compliance management platform for small businesses.</p>
+      <div align="center">
+        <h3>📋 Digital Compliance Platform for MSMEs</h3>
+        <a href="https://github.com/Akshaybharathi2904/MSME-V2">
+          <img width="100%" src="assets/projects/msme-compliance.svg" alt="Digital Compliance Platform for MSMEs Illustration" />
+        </a>
+        <p><em>An AI-powered compliance management platform for small businesses.</em></p>
+      </div>
       <ul>
-        <li>Document processing &amp; automatic due-date extraction</li>
-        <li>Renewal reminders</li>
-        <li>Tamil voice assistant</li>
-        <li>AI-powered assistance</li>
+        <li>📄 Document processing &amp; due-date extraction</li>
+        <li>🔔 Automated compliance renewal reminders</li>
+        <li>🎙️ Tamil voice assistant</li>
+        <li>🤖 AI-powered compliance assistance</li>
       </ul>
-      <p>
-        <img src="https://img.shields.io/badge/MERN_Stack-0b0f1a?style=flat-square&logo=react&logoColor=22d3ee" alt="MERN Stack" />
-        <img src="https://img.shields.io/badge/MongoDB-0b0f1a?style=flat-square&logo=mongodb&logoColor=f43f5e" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/AI_Integration-0b0f1a?style=flat-square" alt="AI Integration" />
-      </p>
-      <p><a href="https://github.com/Akshaybharathi2904/MSME-V2">View Repository &rarr;</a></p>
+      <div align="center">
+        <p>
+          <img src="https://img.shields.io/badge/MERN_Stack-0b0f1a?style=flat-square&logo=react&logoColor=22d3ee" alt="MERN Stack" />
+          <img src="https://img.shields.io/badge/MongoDB-0b0f1a?style=flat-square&logo=mongodb&logoColor=f43f5e" alt="MongoDB" />
+          <img src="https://img.shields.io/badge/AI_Integration-0b0f1a?style=flat-square" alt="AI Integration" />
+        </p>
+        <p>
+          <a href="https://github.com/Akshaybharathi2904/MSME-V2">
+            <img src="https://img.shields.io/badge/View_Repository-MSME_Platform-0b0f1a?style=for-the-badge&logo=github&logoColor=f43f5e&labelColor=111827" alt="View MSME Compliance Platform Repository" />
+          </a>
+        </p>
+      </div>
     </td>
   </tr>
 </table>

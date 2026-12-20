@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 200" width="100%" height="200" role="img" aria-label="ISRO Multimodal Earth Observation AI Illustration">
+  <defs>
+    <linearGradient id="isroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070d" />
+      <stop offset="60%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#130914" />
+    </linearGradient>
+    <linearGradient id="isroBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#f43f5e" />
+    </linearGradient>
+    <radialGradient id="earthGrad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.35" />
+      <stop offset="65%" stop-color="#0f172a" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#05070d" />
+    </radialGradient>
+    <linearGradient id="scanCone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="satGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.5" />
+    </pattern>
+  </defs>
+  <style>
+    .tag { font-family: "SFMono-Regular", Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #22d3ee; }
+    .head { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 24px; font-weight: 800; fill: #f8fafc; }
+    .sub { font-family: "SFMono-Regular", Consolas, monospace; font-size: 12px; fill: #94a3b8; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+
+  <rect width="880" height="200" rx="12" fill="url(#isroBg)" />
+  <rect width="880" height="200" rx="12" fill="url(#satGrid)" />
+  <rect x="1" y="1" width="878" height="198" rx="11" fill="none" stroke="url(#isroBorder)" stroke-width="1.4" />
+
+  <!-- Earth Horizon & Orbital Arc (Right) -->
+  <circle cx="715" cy="175" r="130" fill="url(#earthGrad)" stroke="#22d3ee" stroke-width="1.2" stroke-opacity="0.55" />
+  <ellipse cx="715" cy="175" rx="165" ry="42" transform="rotate(-14 715 175)" fill="none" stroke="#f43f5e" stroke-width="1" stroke-dasharray="5 5" stroke-opacity="0.6" />
+
+  <!-- Satellite Scan Cone & Detection Boxes -->
+  <polygon points="620,48 670,138 755,122" fill="url(#scanCone)" />
+  <rect x="688" y="110" width="26" height="20" fill="none" stroke="#f43f5e" stroke-width="1.4" />
+  <rect x="724" y="124" width="22" height="18" fill="none" stroke="#22d3ee" stroke-width="1.4" />
+  <circle cx="701" cy="120" r="2.5" fill="#f43f5e" class="pulse" />
+
+  <!-- Satellite Icon -->
+  <g transform="translate(596, 30) rotate(-18)">
+    <rect x="12" y="8" width="18" height="12" rx="2" fill="#1e293b" stroke="#22d3ee" stroke-width="1.4" />
+    <rect x="-6" y="10" width="15" height="8" rx="1" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+    <rect x="33" y="10" width="15" height="8" rx="1" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+    <circle cx="21" cy="24" r="2.5" fill="#f43f5e" class="pulse" />
+  </g>
+
+  <!-- Left Content -->
+  <rect x="36" y="34" width="156" height="24" rx="12" fill="#0f172a" stroke="#f43f5e" stroke-width="1" />
+  <circle cx="51" cy="46" r="3.5" fill="#f43f5e" class="pulse" />
+  <text x="62" y="50" class="tag" style="fill:#fda4af;">FLAGSHIP PROJECT</text>
+
+  <text x="36" y="96" class="head">ISRO Multimodal Earth Observation AI</text>
+  <rect x="36" y="110" width="140" height="3" rx="1.5" fill="url(#isroBorder)" />
+  <text x="36" y="138" class="sub">ResNet50 Land Classification · Siamese CNN Change Detection</text>
+  <text x="36" y="160" class="sub">Disaster Monitoring · Leaflet Geospatial Visualization · ChromaDB</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 140" width="100%" height="140" role="img" aria-label="CivicSwarm Illustration">
+  <defs>
+    <linearGradient id="cBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070d" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="cLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+  </defs>
+  <rect width="460" height="140" rx="10" fill="url(#cBg)" stroke="#1e293b" stroke-width="1.2" />
+  <rect x="0" y="0" width="460" height="2.5" rx="1" fill="url(#cLine)" />
+  <!-- Smart City Skyline -->
+  <rect x="300" y="54" width="22" height="58" rx="2" fill="#0f172a" stroke="#22d3ee" stroke-width="1.1" />
+  <rect x="328" y="38" width="26" height="74" rx="2" fill="#0f172a" stroke="#38bdf8" stroke-width="1.1" />
+  <rect x="360" y="62" width="22" height="50" rx="2" fill="#0f172a" stroke="#f43f5e" stroke-width="1.1" />
+  <rect x="388" y="46" width="28" height="66" rx="2" fill="#0f172a" stroke="#22d3ee" stroke-width="1.1" />
+  <!-- Routing Nodes -->
+  <line x1="50" y1="98" x2="130" y2="98" stroke="#22d3ee" stroke-width="1.4" stroke-dasharray="4 3" />
+  <line x1="130" y1="98" x2="220" y2="112" stroke="#f43f5e" stroke-width="1.4" stroke-dasharray="4 3" />
+  <circle cx="50" cy="98" r="5" fill="#22d3ee" />
+  <circle cx="130" cy="98" r="5" fill="#f43f5e" />
+  <circle cx="220" cy="112" r="5" fill="#22d3ee" />
+  <!-- Pin Icon -->
+  <circle cx="50" cy="54" r="18" fill="#0b1120" stroke="#f43f5e" stroke-width="1.4" />
+  <circle cx="50" cy="54" r="6" fill="#f43f5e" />
+  <text x="84" y="52" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">CivicSwarm</text>
+  <text x="84" y="72" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">Civic AI · Geo-Routing · Triage</text>
+</svg>
